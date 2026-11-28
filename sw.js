@@ -1,6 +1,6 @@
 // Sổ thu chi – service worker: giữ sẵn khung app để mở nhanh; dữ liệu luôn lấy mới từ máy chủ.
 const CACHE = 'stc-shell-v1';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/favicon.png'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './favicon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
